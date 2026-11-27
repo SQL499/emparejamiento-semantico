@@ -1,0 +1,15 @@
+{
+  "experimento": "E3_finetune",
+  "inicio": "2026-07-20T20:03:18",
+  "git_commit": "f29699353280d8661f6068b0ea03a45f7c396e13",
+  "git_dirty": true,
+  "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+  "argv": [
+    "scripts/e3_finetune.py"
+  ],
+  "fin": "2026-07-20T20:12:51",
+  "duracion_seg": 572.6,
+  "estado": "OK",
+  "decision": "GO",
+  "mejor_config": "B2"
+}

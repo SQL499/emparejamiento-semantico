@@ -1,0 +1,127 @@
+{
+  "compuerta_hashes_2.1": "OK",
+  "compuerta_aserciones_2.2": "OK (18 aserciones)",
+  "muestreo_texto_oferta_2.3": {
+    "n": 20,
+    "seed": 42,
+    "mismatches": 0
+  },
+  "vacantes_compartidas_2.5": {
+    "n_vacantes_compartidas": 20,
+    "avisoids_compartidos": [
+      8774,
+      19963,
+      23514,
+      26783,
+      28017,
+      29831,
+      33841,
+      51739,
+      56777,
+      57821,
+      59529,
+      60487,
+      62080,
+      65073,
+      65538,
+      65803,
+      66136,
+      66958,
+      68022,
+      68055
+    ],
+    "n_pares_val_afectados": 22,
+    "n_positivos_val_afectados": 9,
+    "perfiles_val_afectados": [
+      "0D399E2FC3022E6F86CDDE91DEEE44F8",
+      "14F96BC6DCB010C1BCE84B9F6616081D",
+      "15FF866E0034E52349357A0A5C591E2B",
+      "27BAE6CC6381DDA6CDB5C70D5F14DF54",
+      "3F8874AC5566F9F48A67778FA72298E9",
+      "40E5A9711DD7B8494C57229831335B86",
+      "41D6240EF5B4CB0B63C06F43E60B0DCB",
+      "4D7EE30820CC4315C1F70CDC10F8C681",
+      "552CD45257DC1435C87E311AFC10607F",
+      "5799FDC356EE84B23A9E73F3649A76A4",
+      "69765EF9849E76C7AA741CD3E3DD36AF",
+      "867ECE72D6C49A3335C6433A553766B5",
+      "933B7DECBF23CAE161079461372A75C9",
+      "9E6D00D3585B4D0A6F4A29B5548856C3",
+      "A4196DF60AD9D3B5E9823054F34C5D3A",
+      "AE0026A4CB94AB9BFCED3D2BB061FE18",
+      "B638836292A2165DB7D510828A15811F",
+      "CD460B55F62245F850C58D5A168847A5",
+      "DFD44931D2EACB683AC8BE4BF80FC115",
+      "E6E325CDBCAE8D1C19E90C3F3D04A369"
+    ]
+  },
+  "coincide_documentacion_2.5": true,
+  "truncados_R1": {
+    "train": 13,
+    "validation": 4,
+    "validation_utilizables": 3,
+    "prefijo_ok": true,
+    "detalle_validation": [
+      {
+        "ID_POSTULANTE": "552CD45257DC1435C87E311AFC10607F",
+        "len_pares": 600,
+        "len_consolidado": 849,
+        "es_prefijo": true,
+        "delta_chars": 249,
+        "utilizable": true
+      },
+      {
+        "ID_POSTULANTE": "40E5A9711DD7B8494C57229831335B86",
+        "len_pares": 600,
+        "len_consolidado": 1205,
+        "es_prefijo": true,
+        "delta_chars": 605,
+        "utilizable": false
+      },
+      {
+        "ID_POSTULANTE": "41D6240EF5B4CB0B63C06F43E60B0DCB",
+        "len_pares": 600,
+        "len_consolidado": 1102,
+        "es_prefijo": true,
+        "delta_chars": 502,
+        "utilizable": true
+      },
+      {
+        "ID_POSTULANTE": "933B7DECBF23CAE161079461372A75C9",
+        "len_pares": 600,
+        "len_consolidado": 1552,
+        "es_prefijo": true,
+        "delta_chars": 952,
+        "utilizable": true
+      }
+    ]
+  },
+  "anclajes_5.3_QA": {
+    "P@1": {
+      "congelado_5.3": 0.25,
+      "simulado": 0.2496,
+      "coincide_3dec": true
+    },
+    "P@3": {
+      "congelado_5.3": 0.25,
+      "simulado": 0.2498,
+      "coincide_3dec": true
+    },
+    "NDCG@3": {
+      "congelado_5.3": 0.393,
+      "simulado": 0.3928,
+      "coincide_3dec": true
+    },
+    "NDCG@5": {
+      "congelado_5.3": 0.544,
+      "simulado": 0.5438,
+      "coincide_3dec": true
+    },
+    "MRR": {
+      "congelado_5.3": 0.489,
+      "simulado": 0.4888,
+      "coincide_3dec": true
+    }
+  },
+  "pytest": "verde"
+}

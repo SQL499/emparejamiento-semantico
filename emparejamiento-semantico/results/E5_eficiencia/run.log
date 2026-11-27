@@ -1,0 +1,46 @@
+[20:21:35] ===== E5_eficiencia | inicio 2026-07-20T20:21:35 | commit a66a98c722f4+dirty =====
+[20:21:35] [hash-gate] OK  ETIQUETADO_FINAL_TRAIN_v2.csv  sha256=476653352b2227f138fb42c01aa040b1da5e9607e12dd6b4a3107b2ab036fb9d
+[20:21:35] [hash-gate] OK  ETIQUETADO_FINAL_VALIDATION_v2.csv  sha256=a0f890eafda0e293c8539f09c02375b2346898f05bf967a25e54c8d3e2a57a2c
+[20:21:35] [hash-gate] OK  ofertas_consolidadas.csv  sha256=22e495ffc0562a36f9b27dae0bb3ab81365680c9ef1af3eead5bb8352b333e37
+[20:21:35] [hash-gate] OK  perfiles_consolidados.csv  sha256=c95322ca4416389dddc2e59c020f807cf0ea35d869ff28856d5de0b57e5364ee
+[20:21:35] [hash-gate] OK  JUSTIFICACIONES_FINAL_TRAIN_v2.csv  sha256=e96c84c755624ec673e70d5708ff3204e84a9af06800cdcca8054dc3dce6b6f8
+[20:21:35] [hash-gate] OK  JUSTIFICACIONES_FINAL_VALIDATION_v2.csv  sha256=e55871d062526fa8ef037c5406ecea5211c3be39246fd982dfe02c1ae8cfe1b2
+[20:21:35] [hash-gate] Las 6 huellas SHA-256 coinciden con §2.1.
+[20:21:35] [aserción §2.2] OK  — TRAIN: 800 filas
+[20:21:35] [aserción §2.2] OK  — TRAIN: 160 ID_POSTULANTE únicos
+[20:21:35] [aserción §2.2] OK  — TRAIN: exactamente 5 candidatas por perfil
+[20:21:35] [aserción §2.2] OK  — TRAIN: 272 pares con ETIQUETA=1
+[20:21:35] [aserción §2.2] OK  — TRAIN: 643 AVISOID únicos
+[20:21:35] [aserción §2.2] OK  — TRAIN: 109 perfiles con >=1 positivo
+[20:21:35] [aserción §2.2] OK  — VALIDATION: 288 filas
+[20:21:35] [aserción §2.2] OK  — VALIDATION: 48 perfiles
+[20:21:35] [aserción §2.2] OK  — VALIDATION: exactamente 6 candidatas por perfil
+[20:21:35] [aserción §2.2] OK  — VALIDATION: 48 positivos
+[20:21:35] [aserción §2.2] OK  — VALIDATION: 285 AVISOID únicos
+[20:21:35] [aserción §2.2] OK  — VALIDATION: 32 perfiles utilizables
+[20:21:35] [aserción §2.2] OK  — VALIDATION: 16 perfiles con PERFIL_SIN_RELEVANTE=1
+[20:21:35] [aserción §2.2] OK  — Intersección ID_POSTULANTE train∩validation = 0
+[20:21:35] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE constante dentro de cada perfil
+[20:21:35] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE consistente con etiquetas (0 inconsistencias)
+[20:21:35] [aserción §2.2] OK  — Sin pares (ID_POSTULANTE, AVISOID) duplicados
+[20:21:35] [aserción §2.2] OK  — Todo AVISOID de los pares existe en ofertas_consolidadas
+[20:21:35] [aserción §2.2] OK  — Todo ID_POSTULANTE existe en perfiles_consolidados
+[20:21:35] [aserción §2.2] OK  — §3: distribución de positivos por perfil utilizable = {1:20, 2:8, 3:4}
+[20:21:35] [aserción §2.2] Las 20 aserciones pasan.
+[20:21:35] [E5] modelo final (GO): models/finetuned_final
+[20:21:35] [E5] perfil de consulta: B69BB9CCE23379967A14CDEADFF0C870 (404 caracteres)
+[20:23:45] [E5] precálculo: 53233 ofertas en 121.2 s (208 lotes de hasta 256)
+[20:23:46] [E5] (cuda) codificación 1 perfil: mediana 18.2 ms, p95 19.2 ms
+[20:23:46] [E5] (cuda) similitud 53233x384 + top-10: mediana 0.47 ms, p95 0.53 ms
+[20:23:47] [E5] (cuda) extremo a extremo: mediana 18.7 ms, p95 20.3 ms
+[20:23:51] [E5] (cpu) codificación 1 perfil: mediana 18.0 ms, p95 21.7 ms
+[20:23:51] [E5] (cpu) similitud 53233x384 + top-10: mediana 2.29 ms, p95 2.64 ms
+[20:23:55] [E5] (cpu) extremo a extremo: mediana 72.2 ms, p95 86.2 ms
+[20:23:55] [E5] referencia opcional BM25 sobre corpus completo…
+[20:23:55] [bm25] tokenizando corpus completo (53233 ofertas, tubería léxica §4.1)…
+[20:23:58] [bm25] documentos con 0 tokens tras la tubería: 0
+[20:23:58] [bm25] construyendo BM25Okapi(k1=1.5, b=0.75, epsilon=0.25)…
+[20:24:15] [E5] BM25 consulta corpus completo + top-10: mediana 343 ms, p95 365 ms
+[20:24:15] [E5] hardware: {'os': 'Windows-11-10.0.26200-SP0', 'cpu': 'Intel64 Family 6 Model 151 Stepping 2, GenuineIntel', 'nucleos_fisicos': 12, 'nucleos_logicos': 20, 'ram_gb': 63.8, 'gpu_nvidia_smi': 'NVIDIA GeForce RTX 4060, 591.86, 8188 MiB', 'torch': '2.11.0+cu128', 'torch_cuda': '12.8', 'cudnn': 91900, 'python': '3.12.1'}
+[20:24:15] [artefacto] results\E5_eficiencia\efficiency.json
+[20:24:15] ===== fin | duración 159.9 s =====

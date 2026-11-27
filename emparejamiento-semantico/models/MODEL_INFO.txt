@@ -1,0 +1,4 @@
+model_name: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+hf_revision_sha: e8f8c211226b894fcb81acc59f3b34ba3efd5f42
+local_dir: models\paraphrase-multilingual-MiniLM-L12-v2
+descargado: 2026-07-20T19:44:08

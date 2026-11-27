@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+numpy
+pandas
+pydantic
+pydantic[email]
+psycopg2-binary
+passlib[bcrypt]
+bcrypt<4.1
+python-jose[cryptography]

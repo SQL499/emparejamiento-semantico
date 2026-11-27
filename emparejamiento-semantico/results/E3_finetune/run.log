@@ -1,0 +1,111 @@
+[20:03:18] ===== E3_finetune | inicio 2026-07-20T20:03:18 | commit f29699353280+dirty =====
+[20:03:18] [hash-gate] OK  ETIQUETADO_FINAL_TRAIN_v2.csv  sha256=476653352b2227f138fb42c01aa040b1da5e9607e12dd6b4a3107b2ab036fb9d
+[20:03:18] [hash-gate] OK  ETIQUETADO_FINAL_VALIDATION_v2.csv  sha256=a0f890eafda0e293c8539f09c02375b2346898f05bf967a25e54c8d3e2a57a2c
+[20:03:18] [hash-gate] OK  ofertas_consolidadas.csv  sha256=22e495ffc0562a36f9b27dae0bb3ab81365680c9ef1af3eead5bb8352b333e37
+[20:03:18] [hash-gate] OK  perfiles_consolidados.csv  sha256=c95322ca4416389dddc2e59c020f807cf0ea35d869ff28856d5de0b57e5364ee
+[20:03:18] [hash-gate] OK  JUSTIFICACIONES_FINAL_TRAIN_v2.csv  sha256=e96c84c755624ec673e70d5708ff3204e84a9af06800cdcca8054dc3dce6b6f8
+[20:03:18] [hash-gate] OK  JUSTIFICACIONES_FINAL_VALIDATION_v2.csv  sha256=e55871d062526fa8ef037c5406ecea5211c3be39246fd982dfe02c1ae8cfe1b2
+[20:03:18] [hash-gate] Las 6 huellas SHA-256 coinciden con §2.1.
+[20:03:19] [aserción §2.2] OK  — TRAIN: 800 filas
+[20:03:19] [aserción §2.2] OK  — TRAIN: 160 ID_POSTULANTE únicos
+[20:03:19] [aserción §2.2] OK  — TRAIN: exactamente 5 candidatas por perfil
+[20:03:19] [aserción §2.2] OK  — TRAIN: 272 pares con ETIQUETA=1
+[20:03:19] [aserción §2.2] OK  — TRAIN: 643 AVISOID únicos
+[20:03:19] [aserción §2.2] OK  — TRAIN: 109 perfiles con >=1 positivo
+[20:03:19] [aserción §2.2] OK  — VALIDATION: 288 filas
+[20:03:19] [aserción §2.2] OK  — VALIDATION: 48 perfiles
+[20:03:19] [aserción §2.2] OK  — VALIDATION: exactamente 6 candidatas por perfil
+[20:03:19] [aserción §2.2] OK  — VALIDATION: 48 positivos
+[20:03:19] [aserción §2.2] OK  — VALIDATION: 285 AVISOID únicos
+[20:03:19] [aserción §2.2] OK  — VALIDATION: 32 perfiles utilizables
+[20:03:19] [aserción §2.2] OK  — VALIDATION: 16 perfiles con PERFIL_SIN_RELEVANTE=1
+[20:03:19] [aserción §2.2] OK  — Intersección ID_POSTULANTE train∩validation = 0
+[20:03:19] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE constante dentro de cada perfil
+[20:03:19] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE consistente con etiquetas (0 inconsistencias)
+[20:03:19] [aserción §2.2] OK  — Sin pares (ID_POSTULANTE, AVISOID) duplicados
+[20:03:19] [aserción §2.2] OK  — Todo AVISOID de los pares existe en ofertas_consolidadas
+[20:03:19] [aserción §2.2] OK  — Todo ID_POSTULANTE existe en perfiles_consolidados
+[20:03:19] [aserción §2.2] OK  — §3: distribución de positivos por perfil utilizable = {1:20, 2:8, 3:4}
+[20:03:19] [aserción §2.2] Las 20 aserciones pasan.
+[20:03:19] [E3] gates OK. El conjunto de evaluación NO se usa en E3 (§0/§9.1).
+[20:03:19] [artefacto] results\E3_finetune\folds.json
+[20:03:19] [E3] pliegue 0: train 128 perfiles | eval 32 (utilizables 18)
+[20:03:19] [E3] pliegue 1: train 128 perfiles | eval 32 (utilizables 24)
+[20:03:19] [E3] pliegue 2: train 128 perfiles | eval 32 (utilizables 23)
+[20:03:19] [E3] pliegue 3: train 128 perfiles | eval 32 (utilizables 21)
+[20:03:19] [E3] pliegue 4: train 128 perfiles | eval 32 (utilizables 23)
+[20:03:19] [E3] perfiles utilizables totales en CV: 109 (esperado 109, §2.2)
+[20:03:19] [E3] evaluando zero-shot por pliegue…
+[20:03:27] [E3] zero-shot pliegue 0: NDCG@3=0.8453, MRR=0.9074
+[20:03:28] [E3] zero-shot pliegue 1: NDCG@3=0.7878, MRR=0.8472
+[20:03:28] [E3] zero-shot pliegue 2: NDCG@3=0.7601, MRR=0.8188
+[20:03:28] [E3] zero-shot pliegue 3: NDCG@3=0.7546, MRR=0.8468
+[20:03:29] [E3] zero-shot pliegue 4: NDCG@3=0.5836, MRR=0.7203
+[20:03:40] [E3] A1_f0: 221 ejemplos, 1 época(s), batch 32, 11.2 s
+[20:03:43] [E3] A1_f0: NDCG@3=0.9150, MRR=0.9352 (zs pliegue: 0.8453)
+[20:03:49] [E3] A1_f1: 215 ejemplos, 1 época(s), batch 32, 6.3 s
+[20:03:50] [E3] A1_f1: NDCG@3=0.8972, MRR=0.9097 (zs pliegue: 0.7878)
+[20:03:55] [E3] A1_f2: 210 ejemplos, 1 época(s), batch 32, 5.8 s
+[20:03:56] [E3] A1_f2: NDCG@3=0.7990, MRR=0.8514 (zs pliegue: 0.7601)
+[20:04:04] [E3] A1_f3: 220 ejemplos, 1 época(s), batch 32, 7.6 s
+[20:04:04] [E3] A1_f3: NDCG@3=0.7621, MRR=0.8929 (zs pliegue: 0.7546)
+[20:04:10] [E3] A1_f4: 222 ejemplos, 1 época(s), batch 32, 5.8 s
+[20:04:11] [E3] A1_f4: NDCG@3=0.6920, MRR=0.7507 (zs pliegue: 0.5836)
+[20:04:25] [E3] A2_f0: 221 ejemplos, 2 época(s), batch 32, 14.2 s
+[20:04:26] [E3] A2_f0: NDCG@3=0.9495, MRR=0.9444 (zs pliegue: 0.8453)
+[20:04:39] [E3] A2_f1: 215 ejemplos, 2 época(s), batch 32, 13.2 s
+[20:04:40] [E3] A2_f1: NDCG@3=0.9038, MRR=0.9167 (zs pliegue: 0.7878)
+[20:04:49] [E3] A2_f2: 210 ejemplos, 2 época(s), batch 32, 9.1 s
+[20:04:49] [E3] A2_f2: NDCG@3=0.8066, MRR=0.8732 (zs pliegue: 0.7601)
+[20:05:04] [E3] A2_f3: 220 ejemplos, 2 época(s), batch 32, 14.6 s
+[20:05:05] [E3] A2_f3: NDCG@3=0.7762, MRR=0.8929 (zs pliegue: 0.7546)
+[20:05:15] [E3] A2_f4: 222 ejemplos, 2 época(s), batch 32, 10.2 s
+[20:05:16] [E3] A2_f4: NDCG@3=0.7462, MRR=0.8014 (zs pliegue: 0.5836)
+[20:05:36] [E3] A3_f0: 221 ejemplos, 3 época(s), batch 32, 20.0 s
+[20:05:36] [E3] A3_f0: NDCG@3=0.9659, MRR=0.9444 (zs pliegue: 0.8453)
+[20:05:52] [E3] A3_f1: 215 ejemplos, 3 época(s), batch 32, 16.1 s
+[20:05:53] [E3] A3_f1: NDCG@3=0.8851, MRR=0.8889 (zs pliegue: 0.7878)
+[20:06:17] [E3] A3_f2: 210 ejemplos, 3 época(s), batch 32, 24.3 s
+[20:06:19] [E3] A3_f2: NDCG@3=0.8066, MRR=0.8732 (zs pliegue: 0.7601)
+[20:06:50] [E3] A3_f3: 220 ejemplos, 3 época(s), batch 32, 30.9 s
+[20:06:53] [E3] A3_f3: NDCG@3=0.7903, MRR=0.8929 (zs pliegue: 0.7546)
+[20:07:14] [E3] A3_f4: 222 ejemplos, 3 época(s), batch 32, 21.4 s
+[20:07:15] [E3] A3_f4: NDCG@3=0.7510, MRR=0.8087 (zs pliegue: 0.5836)
+[20:07:27] [E3] B1_f0: 640 ejemplos, 1 época(s), batch 16, 11.9 s
+[20:07:28] [E3] B1_f0: NDCG@3=0.9615, MRR=0.9444 (zs pliegue: 0.8453)
+[20:07:38] [E3] B1_f1: 640 ejemplos, 1 época(s), batch 16, 10.0 s
+[20:07:38] [E3] B1_f1: NDCG@3=0.9017, MRR=0.9097 (zs pliegue: 0.7878)
+[20:07:48] [E3] B1_f2: 640 ejemplos, 1 época(s), batch 16, 9.9 s
+[20:07:49] [E3] B1_f2: NDCG@3=0.8358, MRR=0.8333 (zs pliegue: 0.7601)
+[20:07:59] [E3] B1_f3: 640 ejemplos, 1 época(s), batch 16, 10.1 s
+[20:07:59] [E3] B1_f3: NDCG@3=0.8214, MRR=0.8770 (zs pliegue: 0.7546)
+[20:08:09] [E3] B1_f4: 640 ejemplos, 1 época(s), batch 16, 10.2 s
+[20:08:10] [E3] B1_f4: NDCG@3=0.7965, MRR=0.8362 (zs pliegue: 0.5836)
+[20:08:29] [E3] B2_f0: 640 ejemplos, 2 época(s), batch 16, 18.9 s
+[20:08:29] [E3] B2_f0: NDCG@3=0.9570, MRR=0.9722 (zs pliegue: 0.8453)
+[20:08:51] [E3] B2_f1: 640 ejemplos, 2 época(s), batch 16, 21.3 s
+[20:08:51] [E3] B2_f1: NDCG@3=0.9085, MRR=0.9167 (zs pliegue: 0.7878)
+[20:09:13] [E3] B2_f2: 640 ejemplos, 2 época(s), batch 16, 21.9 s
+[20:09:14] [E3] B2_f2: NDCG@3=0.8668, MRR=0.8841 (zs pliegue: 0.7601)
+[20:09:35] [E3] B2_f3: 640 ejemplos, 2 época(s), batch 16, 20.8 s
+[20:09:35] [E3] B2_f3: NDCG@3=0.8491, MRR=0.9286 (zs pliegue: 0.7546)
+[20:09:55] [E3] B2_f4: 640 ejemplos, 2 época(s), batch 16, 19.5 s
+[20:09:55] [E3] B2_f4: NDCG@3=0.7710, MRR=0.8145 (zs pliegue: 0.5836)
+[20:10:23] [E3] B3_f0: 640 ejemplos, 3 época(s), batch 16, 27.6 s
+[20:10:23] [E3] B3_f0: NDCG@3=0.9489, MRR=0.9444 (zs pliegue: 0.8453)
+[20:10:54] [E3] B3_f1: 640 ejemplos, 3 época(s), batch 16, 31.1 s
+[20:10:55] [E3] B3_f1: NDCG@3=0.8847, MRR=0.9062 (zs pliegue: 0.7878)
+[20:11:25] [E3] B3_f2: 640 ejemplos, 3 época(s), batch 16, 29.8 s
+[20:11:25] [E3] B3_f2: NDCG@3=0.8668, MRR=0.8841 (zs pliegue: 0.7601)
+[20:11:54] [E3] B3_f3: 640 ejemplos, 3 época(s), batch 16, 28.9 s
+[20:11:55] [E3] B3_f3: NDCG@3=0.8315, MRR=0.9048 (zs pliegue: 0.7546)
+[20:12:24] [E3] B3_f4: 640 ejemplos, 3 época(s), batch 16, 29.4 s
+[20:12:25] [E3] B3_f4: NDCG@3=0.7493, MRR=0.8109 (zs pliegue: 0.5836)
+[20:12:25] [E3] rejilla completa: 30 corridas en 8.9 min
+[20:12:25] [artefacto] results\E3_finetune\gonogo.json
+[20:12:25] [E3][GO/NO-GO §9.3] mejor config: B2 (NDCG@3 CV 0.8705 vs zero-shot 0.7463; mejoras en 5/5 pliegues) → GO
+[20:12:25] [E3] GO: reentrenando B2 sobre los 160 perfiles de TRAIN (misma receta, semilla 42)…
+[20:12:50] [E3] final_160: 800 ejemplos, 2 época(s), batch 16, 25.0 s
+[20:12:51] [E3] modelo final guardado en C:\Users\Usuario\Desktop\ESTUDIOS  ARCHIVOS\UPC CICLO 10\TP1\emparejamiento-semantico\models\finetuned_final
+[20:12:51] [artefacto] results\E3_finetune\final_training.json
+[20:12:51] ===== fin | duración 572.6 s =====

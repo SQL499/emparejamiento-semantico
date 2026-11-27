@@ -1,0 +1,43 @@
+[19:59:44] ===== E1_bm25 | inicio 2026-07-20T19:59:44 | commit c95fa360feb3+dirty =====
+[19:59:44] [hash-gate] OK  ETIQUETADO_FINAL_TRAIN_v2.csv  sha256=476653352b2227f138fb42c01aa040b1da5e9607e12dd6b4a3107b2ab036fb9d
+[19:59:44] [hash-gate] OK  ETIQUETADO_FINAL_VALIDATION_v2.csv  sha256=a0f890eafda0e293c8539f09c02375b2346898f05bf967a25e54c8d3e2a57a2c
+[19:59:44] [hash-gate] OK  ofertas_consolidadas.csv  sha256=22e495ffc0562a36f9b27dae0bb3ab81365680c9ef1af3eead5bb8352b333e37
+[19:59:44] [hash-gate] OK  perfiles_consolidados.csv  sha256=c95322ca4416389dddc2e59c020f807cf0ea35d869ff28856d5de0b57e5364ee
+[19:59:44] [hash-gate] OK  JUSTIFICACIONES_FINAL_TRAIN_v2.csv  sha256=e96c84c755624ec673e70d5708ff3204e84a9af06800cdcca8054dc3dce6b6f8
+[19:59:44] [hash-gate] OK  JUSTIFICACIONES_FINAL_VALIDATION_v2.csv  sha256=e55871d062526fa8ef037c5406ecea5211c3be39246fd982dfe02c1ae8cfe1b2
+[19:59:44] [hash-gate] Las 6 huellas SHA-256 coinciden con §2.1.
+[19:59:44] [aserción §2.2] OK  — TRAIN: 800 filas
+[19:59:44] [aserción §2.2] OK  — TRAIN: 160 ID_POSTULANTE únicos
+[19:59:44] [aserción §2.2] OK  — TRAIN: exactamente 5 candidatas por perfil
+[19:59:44] [aserción §2.2] OK  — TRAIN: 272 pares con ETIQUETA=1
+[19:59:44] [aserción §2.2] OK  — TRAIN: 643 AVISOID únicos
+[19:59:44] [aserción §2.2] OK  — TRAIN: 109 perfiles con >=1 positivo
+[19:59:44] [aserción §2.2] OK  — VALIDATION: 288 filas
+[19:59:44] [aserción §2.2] OK  — VALIDATION: 48 perfiles
+[19:59:44] [aserción §2.2] OK  — VALIDATION: exactamente 6 candidatas por perfil
+[19:59:44] [aserción §2.2] OK  — VALIDATION: 48 positivos
+[19:59:44] [aserción §2.2] OK  — VALIDATION: 285 AVISOID únicos
+[19:59:44] [aserción §2.2] OK  — VALIDATION: 32 perfiles utilizables
+[19:59:44] [aserción §2.2] OK  — VALIDATION: 16 perfiles con PERFIL_SIN_RELEVANTE=1
+[19:59:44] [aserción §2.2] OK  — Intersección ID_POSTULANTE train∩validation = 0
+[19:59:44] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE constante dentro de cada perfil
+[19:59:44] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE consistente con etiquetas (0 inconsistencias)
+[19:59:44] [aserción §2.2] OK  — Sin pares (ID_POSTULANTE, AVISOID) duplicados
+[19:59:44] [aserción §2.2] OK  — Todo AVISOID de los pares existe en ofertas_consolidadas
+[19:59:44] [aserción §2.2] OK  — Todo ID_POSTULANTE existe en perfiles_consolidados
+[19:59:44] [aserción §2.2] OK  — §3: distribución de positivos por perfil utilizable = {1:20, 2:8, 3:4}
+[19:59:44] [aserción §2.2] Las 20 aserciones pasan.
+[19:59:44] [gate §5.4] harness OK antes de E1
+[19:59:44] [E1] perfiles utilizables: 32 (§2.4)
+[19:59:44] [bm25] tokenizando corpus completo (53233 ofertas, tubería léxica §4.1)…
+[19:59:46] [bm25] documentos con 0 tokens tras la tubería: 0
+[19:59:46] [bm25] construyendo BM25Okapi(k1=1.5, b=0.75, epsilon=0.25)…
+[19:59:46] [artefacto] C:\Users\Usuario\Desktop\ESTUDIOS  ARCHIVOS\UPC CICLO 10\TP1\emparejamiento-semantico\results\E1_bm25\per_profile.csv
+[19:59:46] [E1] P@1 = 0.9062 (azar esperado 0.25)
+[19:59:46] [E1] P@3 = 0.4583 (azar esperado 0.25)
+[19:59:46] [E1] NDCG@3 = 0.9244 (azar esperado 0.393)
+[19:59:46] [E1] NDCG@5 = 0.9527 (azar esperado 0.544)
+[19:59:46] [E1] MRR = 0.9479 (azar esperado 0.489)
+[19:59:46] [E1] empates (§5.2): {'perfiles_con_empates': 27, 'total_grupos_empate': 27, 'total_items_empatados': 89}
+[19:59:46] [artefacto] results\E1_bm25\metrics.json
+[19:59:46] ===== fin | duración 2.3 s =====

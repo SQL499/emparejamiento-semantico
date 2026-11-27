@@ -1,0 +1,20 @@
+{
+  "experimento": "E1_bm25",
+  "inicio": "2026-07-20T19:59:44",
+  "git_commit": "c95fa360feb3be74d3fdd30e47cd74cefbff9bec",
+  "git_dirty": true,
+  "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+  "argv": [
+    "scripts/e1_bm25.py"
+  ],
+  "fin": "2026-07-20T19:59:46",
+  "duracion_seg": 2.3,
+  "estado": "OK",
+  "agregados": {
+    "P@1": 0.90625,
+    "P@3": 0.45833333333333326,
+    "NDCG@3": 0.9244178692717777,
+    "NDCG@5": 0.952714135782496,
+    "MRR": 0.9479166666666667
+  }
+}

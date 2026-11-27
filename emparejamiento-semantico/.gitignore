@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Modelo base: se descarga desde Hugging Face (4.4 GB de copias)
+models/paraphrase-multilingual-MiniLM-L12-v2/
+
+# Pesos del modelo ya entrenado: esto se va a Hugging Face (449 MB, GitHub no los acepta)
+models/finetuned_final/model.safetensors
+
+# Temporales de entrenamiento CV
+tmp_finetune/

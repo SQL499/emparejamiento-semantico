@@ -1,0 +1,50 @@
+[20:15:41] ===== E4_final | inicio 2026-07-20T20:15:41 | commit a28087b08c34+dirty =====
+[20:15:41] [hash-gate] OK  ETIQUETADO_FINAL_TRAIN_v2.csv  sha256=476653352b2227f138fb42c01aa040b1da5e9607e12dd6b4a3107b2ab036fb9d
+[20:15:41] [hash-gate] OK  ETIQUETADO_FINAL_VALIDATION_v2.csv  sha256=a0f890eafda0e293c8539f09c02375b2346898f05bf967a25e54c8d3e2a57a2c
+[20:15:41] [hash-gate] OK  ofertas_consolidadas.csv  sha256=22e495ffc0562a36f9b27dae0bb3ab81365680c9ef1af3eead5bb8352b333e37
+[20:15:41] [hash-gate] OK  perfiles_consolidados.csv  sha256=c95322ca4416389dddc2e59c020f807cf0ea35d869ff28856d5de0b57e5364ee
+[20:15:41] [hash-gate] OK  JUSTIFICACIONES_FINAL_TRAIN_v2.csv  sha256=e96c84c755624ec673e70d5708ff3204e84a9af06800cdcca8054dc3dce6b6f8
+[20:15:41] [hash-gate] OK  JUSTIFICACIONES_FINAL_VALIDATION_v2.csv  sha256=e55871d062526fa8ef037c5406ecea5211c3be39246fd982dfe02c1ae8cfe1b2
+[20:15:41] [hash-gate] Las 6 huellas SHA-256 coinciden con §2.1.
+[20:15:41] [aserción §2.2] OK  — TRAIN: 800 filas
+[20:15:41] [aserción §2.2] OK  — TRAIN: 160 ID_POSTULANTE únicos
+[20:15:41] [aserción §2.2] OK  — TRAIN: exactamente 5 candidatas por perfil
+[20:15:41] [aserción §2.2] OK  — TRAIN: 272 pares con ETIQUETA=1
+[20:15:41] [aserción §2.2] OK  — TRAIN: 643 AVISOID únicos
+[20:15:41] [aserción §2.2] OK  — TRAIN: 109 perfiles con >=1 positivo
+[20:15:41] [aserción §2.2] OK  — VALIDATION: 288 filas
+[20:15:41] [aserción §2.2] OK  — VALIDATION: 48 perfiles
+[20:15:41] [aserción §2.2] OK  — VALIDATION: exactamente 6 candidatas por perfil
+[20:15:41] [aserción §2.2] OK  — VALIDATION: 48 positivos
+[20:15:41] [aserción §2.2] OK  — VALIDATION: 285 AVISOID únicos
+[20:15:41] [aserción §2.2] OK  — VALIDATION: 32 perfiles utilizables
+[20:15:41] [aserción §2.2] OK  — VALIDATION: 16 perfiles con PERFIL_SIN_RELEVANTE=1
+[20:15:41] [aserción §2.2] OK  — Intersección ID_POSTULANTE train∩validation = 0
+[20:15:41] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE constante dentro de cada perfil
+[20:15:41] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE consistente con etiquetas (0 inconsistencias)
+[20:15:41] [aserción §2.2] OK  — Sin pares (ID_POSTULANTE, AVISOID) duplicados
+[20:15:41] [aserción §2.2] OK  — Todo AVISOID de los pares existe en ofertas_consolidadas
+[20:15:41] [aserción §2.2] OK  — Todo ID_POSTULANTE existe en perfiles_consolidados
+[20:15:41] [aserción §2.2] OK  — §3: distribución de positivos por perfil utilizable = {1:20, 2:8, 3:4}
+[20:15:41] [aserción §2.2] Las 20 aserciones pasan.
+[20:15:41] [E4] decisión E3: GO (mejor config B2)
+[20:15:41] [E4] modelo final: Fine-tuned (B2) desde models/finetuned_final | dispositivo cuda
+[20:16:03] [artefacto] C:\Users\Usuario\Desktop\ESTUDIOS  ARCHIVOS\UPC CICLO 10\TP1\emparejamiento-semantico\results\E4_final\per_profile.csv
+[20:16:03] [E4] modelo final P@1 = 0.7812 (azar 0.25)
+[20:16:03] [E4] modelo final P@3 = 0.4583 (azar 0.25)
+[20:16:03] [E4] modelo final NDCG@3 = 0.8803 (azar 0.393)
+[20:16:03] [E4] modelo final NDCG@5 = 0.9062 (azar 0.544)
+[20:16:03] [E4] modelo final MRR = 0.8854 (azar 0.489)
+[20:16:03] [E4] empates: {'perfiles_con_empates': 0, 'total_grupos_empate': 0, 'total_items_empatados': 0}
+[20:16:03] [E4] final vs BM25 — NDCG@3: dif=-0.0441, p=0.2722
+[20:16:03] [E4] final vs BM25 — MRR: dif=-0.0625, p=0.2771
+[20:16:03] [E4] final vs BM25 — P@1: dif=-0.1250, p=0.2847
+[20:16:03] [R1] perfiles utilizables afectados por truncamiento: 3 (protocolo: 4 identificados sobre v1)
+[20:16:04] [artefacto] results\E4_final\r1_robustez.json
+[20:16:04] [R1] canónico NDCG@3=0.8803 vs consolidado NDCG@3=0.8833
+[20:16:04] [artefacto] results\E4_final\s1_sensibilidad.json
+[20:16:04] [S1] 32 perfiles NDCG@3=0.8803 | complemento (n=20) NDCG@3=0.8872
+[20:16:04] [artefacto] C:\Users\Usuario\Desktop\ESTUDIOS  ARCHIVOS\UPC CICLO 10\TP1\emparejamiento-semantico\results\E4_final\analisis_cualitativo_datos.md (7 perfiles)
+[20:16:04] [artefacto] results\E4_final\metrics.json
+[20:16:04] [E4] marker de pasada única escrito
+[20:16:04] ===== fin | duración 23.0 s =====

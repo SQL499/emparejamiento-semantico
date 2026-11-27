@@ -1,0 +1,21 @@
+{
+  "experimento": "E4_final",
+  "inicio": "2026-07-20T20:15:41",
+  "git_commit": "a28087b08c341444d3b07f15a1963d88f85131f5",
+  "git_dirty": true,
+  "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+  "argv": [
+    "scripts/e4_final.py"
+  ],
+  "fin": "2026-07-20T20:16:04",
+  "duracion_seg": 23.0,
+  "estado": "OK",
+  "modelo_final": "Fine-tuned (B2)",
+  "agregados": {
+    "P@1": 0.78125,
+    "P@3": 0.45833333333333326,
+    "NDCG@3": 0.8803041934051542,
+    "NDCG@5": 0.9062185388472743,
+    "MRR": 0.8854166666666666
+  }
+}

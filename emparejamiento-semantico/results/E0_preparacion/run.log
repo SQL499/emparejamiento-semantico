@@ -1,0 +1,124 @@
+[19:56:07] ===== E0_preparacion | inicio 2026-07-20T19:56:07 | commit 23668c3f3ccf+dirty =====
+[19:56:07] [hash-gate] OK  ETIQUETADO_FINAL_TRAIN_v2.csv  sha256=476653352b2227f138fb42c01aa040b1da5e9607e12dd6b4a3107b2ab036fb9d
+[19:56:07] [hash-gate] OK  ETIQUETADO_FINAL_VALIDATION_v2.csv  sha256=a0f890eafda0e293c8539f09c02375b2346898f05bf967a25e54c8d3e2a57a2c
+[19:56:07] [hash-gate] OK  ofertas_consolidadas.csv  sha256=22e495ffc0562a36f9b27dae0bb3ab81365680c9ef1af3eead5bb8352b333e37
+[19:56:07] [hash-gate] OK  perfiles_consolidados.csv  sha256=c95322ca4416389dddc2e59c020f807cf0ea35d869ff28856d5de0b57e5364ee
+[19:56:07] [hash-gate] OK  JUSTIFICACIONES_FINAL_TRAIN_v2.csv  sha256=e96c84c755624ec673e70d5708ff3204e84a9af06800cdcca8054dc3dce6b6f8
+[19:56:07] [hash-gate] OK  JUSTIFICACIONES_FINAL_VALIDATION_v2.csv  sha256=e55871d062526fa8ef037c5406ecea5211c3be39246fd982dfe02c1ae8cfe1b2
+[19:56:07] [hash-gate] Las 6 huellas SHA-256 coinciden con §2.1.
+[19:56:07] [aserción §2.2] OK  — TRAIN: 800 filas
+[19:56:07] [aserción §2.2] OK  — TRAIN: 160 ID_POSTULANTE únicos
+[19:56:07] [aserción §2.2] OK  — TRAIN: exactamente 5 candidatas por perfil
+[19:56:07] [aserción §2.2] OK  — TRAIN: 272 pares con ETIQUETA=1
+[19:56:07] [aserción §2.2] OK  — TRAIN: 643 AVISOID únicos
+[19:56:07] [aserción §2.2] OK  — TRAIN: 109 perfiles con >=1 positivo
+[19:56:07] [aserción §2.2] OK  — VALIDATION: 288 filas
+[19:56:07] [aserción §2.2] OK  — VALIDATION: 48 perfiles
+[19:56:07] [aserción §2.2] OK  — VALIDATION: exactamente 6 candidatas por perfil
+[19:56:07] [aserción §2.2] OK  — VALIDATION: 48 positivos
+[19:56:07] [aserción §2.2] OK  — VALIDATION: 285 AVISOID únicos
+[19:56:07] [aserción §2.2] OK  — VALIDATION: 32 perfiles utilizables
+[19:56:07] [aserción §2.2] OK  — VALIDATION: 16 perfiles con PERFIL_SIN_RELEVANTE=1
+[19:56:07] [aserción §2.2] OK  — Intersección ID_POSTULANTE train∩validation = 0
+[19:56:07] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE constante dentro de cada perfil
+[19:56:07] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE consistente con etiquetas (0 inconsistencias)
+[19:56:07] [aserción §2.2] OK  — Sin pares (ID_POSTULANTE, AVISOID) duplicados
+[19:56:07] [aserción §2.2] OK  — Todo AVISOID de los pares existe en ofertas_consolidadas
+[19:56:07] [aserción §2.2] OK  — Todo ID_POSTULANTE existe en perfiles_consolidados
+[19:56:07] [aserción §2.2] OK  — §3: distribución de positivos por perfil utilizable = {1:20, 2:8, 3:4}
+[19:56:07] [aserción §2.2] Las 20 aserciones pasan.
+[19:56:07] [canónico §2.3] TRAIN 800 pares, VALIDATION 288 pares construidos (join AVISOID sin huecos)
+[19:56:07] [muestreo §2.3] fila 4574 AVISOID=5821: OK
+[19:56:07] [muestreo §2.3] fila 4749 AVISOID=6044: MISMATCH
+[19:56:07] [muestreo §2.3] fila 5012 AVISOID=6397: OK
+[19:56:07] [muestreo §2.3] fila 6819 AVISOID=8674: OK
+[19:56:07] [muestreo §2.3] fila 10722 AVISOID=13668: OK
+[19:56:07] [muestreo §2.3] fila 23044 AVISOID=29437: OK
+[19:56:07] [muestreo §2.3] fila 23355 AVISOID=29845: OK
+[19:56:07] [muestreo §2.3] fila 23975 AVISOID=30614: OK
+[19:56:07] [muestreo §2.3] fila 27319 AVISOID=34861: OK
+[19:56:07] [muestreo §2.3] fila 28021 AVISOID=35753: MISMATCH
+[19:56:07] [muestreo §2.3] fila 34833 AVISOID=44475: OK
+[19:56:07] [muestreo §2.3] fila 37114 AVISOID=47451: OK
+[19:56:07] [muestreo §2.3] fila 38189 AVISOID=48826: OK
+[19:56:07] [muestreo §2.3] fila 39161 AVISOID=50076: OK
+[19:56:07] [muestreo §2.3] fila 40513 AVISOID=51811: MISMATCH
+[19:56:07] [muestreo §2.3] fila 41186 AVISOID=52679: OK
+[19:56:07] [muestreo §2.3] fila 41841 AVISOID=53519: OK
+[19:56:07] [muestreo §2.3] fila 44701 AVISOID=57201: OK
+[19:56:07] [muestreo §2.3] fila 45693 AVISOID=58454: MISMATCH
+[19:56:07] [muestreo §2.3] fila 51927 AVISOID=66463: OK
+[19:56:07]   esperado: 'ANALISTA DE CRÉDITOS PARURO REF 567 2023. Sector: Banca/Finanzas/Seguros. Ocupacion:  . Competencias: analizar el historial crediticio de los clientes potenciales; analizar el riesgo financiero; anali'
+[19:56:07]   obtenido: 'ANALISTA DE CRÉDITOS PARURO REF 567 2023. Sector: Banca/Finanzas/Seguros. Competencias: analizar el historial crediticio de los clientes potenciales; analizar el riesgo financiero; analizar préstamos;'
+[19:56:07]   esperado: 'TÉCNICO DE LÍNEAS DE TRANSMISIÓN. Sector: Suministro de electricidad, gas y agua. Ocupacion:  . Competencias: examinar materiales de construcción; procedimientos de prueba del equipo y material eléctr'
+[19:56:07]   obtenido: 'TÉCNICO DE LÍNEAS DE TRANSMISIÓN. Sector: Suministro de electricidad, gas y agua. Competencias: examinar materiales de construcción; procedimientos de prueba del equipo y material eléctrico; respetar '
+[19:56:07]   esperado: 'Almacenero. Sector: Textil. Ocupacion:  . Competencias: empaquetar mercancías; preparar los pedidos para el envío; recibir mercancías'
+[19:56:07]   obtenido: 'Almacenero. Sector: Textil. Competencias: empaquetar mercancías; preparar los pedidos para el envío; recibir mercancías'
+[19:56:07]   esperado: 'Supervisor Senior de InHouse y Undel / Callao. Sector: Logística / Distribución. Ocupacion:  . Competencias: analizar las tendencias de la cadena de suministro; aplicar gestión de seguridad; crear sol'
+[19:56:07]   obtenido: 'Supervisor Senior de InHouse y Undel / Callao. Sector: Logística / Distribución. Competencias: analizar las tendencias de la cadena de suministro; aplicar gestión de seguridad; crear soluciones para p'
+[19:56:07] ===== fin | duración 0.4 s =====
+[19:58:29] ===== E0_preparacion | inicio 2026-07-20T19:58:29 | commit 2340063948a4 =====
+[19:58:29] [hash-gate] OK  ETIQUETADO_FINAL_TRAIN_v2.csv  sha256=476653352b2227f138fb42c01aa040b1da5e9607e12dd6b4a3107b2ab036fb9d
+[19:58:29] [hash-gate] OK  ETIQUETADO_FINAL_VALIDATION_v2.csv  sha256=a0f890eafda0e293c8539f09c02375b2346898f05bf967a25e54c8d3e2a57a2c
+[19:58:29] [hash-gate] OK  ofertas_consolidadas.csv  sha256=22e495ffc0562a36f9b27dae0bb3ab81365680c9ef1af3eead5bb8352b333e37
+[19:58:29] [hash-gate] OK  perfiles_consolidados.csv  sha256=c95322ca4416389dddc2e59c020f807cf0ea35d869ff28856d5de0b57e5364ee
+[19:58:29] [hash-gate] OK  JUSTIFICACIONES_FINAL_TRAIN_v2.csv  sha256=e96c84c755624ec673e70d5708ff3204e84a9af06800cdcca8054dc3dce6b6f8
+[19:58:29] [hash-gate] OK  JUSTIFICACIONES_FINAL_VALIDATION_v2.csv  sha256=e55871d062526fa8ef037c5406ecea5211c3be39246fd982dfe02c1ae8cfe1b2
+[19:58:29] [hash-gate] Las 6 huellas SHA-256 coinciden con §2.1.
+[19:58:30] [aserción §2.2] OK  — TRAIN: 800 filas
+[19:58:30] [aserción §2.2] OK  — TRAIN: 160 ID_POSTULANTE únicos
+[19:58:30] [aserción §2.2] OK  — TRAIN: exactamente 5 candidatas por perfil
+[19:58:30] [aserción §2.2] OK  — TRAIN: 272 pares con ETIQUETA=1
+[19:58:30] [aserción §2.2] OK  — TRAIN: 643 AVISOID únicos
+[19:58:30] [aserción §2.2] OK  — TRAIN: 109 perfiles con >=1 positivo
+[19:58:30] [aserción §2.2] OK  — VALIDATION: 288 filas
+[19:58:30] [aserción §2.2] OK  — VALIDATION: 48 perfiles
+[19:58:30] [aserción §2.2] OK  — VALIDATION: exactamente 6 candidatas por perfil
+[19:58:30] [aserción §2.2] OK  — VALIDATION: 48 positivos
+[19:58:30] [aserción §2.2] OK  — VALIDATION: 285 AVISOID únicos
+[19:58:30] [aserción §2.2] OK  — VALIDATION: 32 perfiles utilizables
+[19:58:30] [aserción §2.2] OK  — VALIDATION: 16 perfiles con PERFIL_SIN_RELEVANTE=1
+[19:58:30] [aserción §2.2] OK  — Intersección ID_POSTULANTE train∩validation = 0
+[19:58:30] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE constante dentro de cada perfil
+[19:58:30] [aserción §2.2] OK  — PERFIL_SIN_RELEVANTE consistente con etiquetas (0 inconsistencias)
+[19:58:30] [aserción §2.2] OK  — Sin pares (ID_POSTULANTE, AVISOID) duplicados
+[19:58:30] [aserción §2.2] OK  — Todo AVISOID de los pares existe en ofertas_consolidadas
+[19:58:30] [aserción §2.2] OK  — Todo ID_POSTULANTE existe en perfiles_consolidados
+[19:58:30] [aserción §2.2] OK  — §3: distribución de positivos por perfil utilizable = {1:20, 2:8, 3:4}
+[19:58:30] [aserción §2.2] Las 20 aserciones pasan.
+[19:58:30] [canónico §2.3] TRAIN 800 pares, VALIDATION 288 pares construidos (join AVISOID sin huecos)
+[19:58:30] [muestreo §2.3] fila 4574 AVISOID=5821: OK
+[19:58:30] [muestreo §2.3] fila 4749 AVISOID=6044: OK
+[19:58:30] [muestreo §2.3] fila 5012 AVISOID=6397: OK
+[19:58:30] [muestreo §2.3] fila 6819 AVISOID=8674: OK
+[19:58:30] [muestreo §2.3] fila 10722 AVISOID=13668: OK
+[19:58:30] [muestreo §2.3] fila 23044 AVISOID=29437: OK
+[19:58:30] [muestreo §2.3] fila 23355 AVISOID=29845: OK
+[19:58:30] [muestreo §2.3] fila 23975 AVISOID=30614: OK
+[19:58:30] [muestreo §2.3] fila 27319 AVISOID=34861: OK
+[19:58:30] [muestreo §2.3] fila 28021 AVISOID=35753: OK
+[19:58:30] [muestreo §2.3] fila 34833 AVISOID=44475: OK
+[19:58:30] [muestreo §2.3] fila 37114 AVISOID=47451: OK
+[19:58:30] [muestreo §2.3] fila 38189 AVISOID=48826: OK
+[19:58:30] [muestreo §2.3] fila 39161 AVISOID=50076: OK
+[19:58:30] [muestreo §2.3] fila 40513 AVISOID=51811: OK
+[19:58:30] [muestreo §2.3] fila 41186 AVISOID=52679: OK
+[19:58:30] [muestreo §2.3] fila 41841 AVISOID=53519: OK
+[19:58:30] [muestreo §2.3] fila 44701 AVISOID=57201: OK
+[19:58:30] [muestreo §2.3] fila 45693 AVISOID=58454: OK
+[19:58:30] [muestreo §2.3] fila 51927 AVISOID=66463: OK
+[19:58:30] [muestreo §2.3] 20/20 muestras coinciden con la concatenación título + sector + ocupación + competencias.
+[19:58:30] [C2] 5 pares canónicos en C:\Users\Usuario\Desktop\ESTUDIOS  ARCHIVOS\UPC CICLO 10\TP1\emparejamiento-semantico\results\E0_preparacion\C2_pares_canonicos.md
+[19:58:30] [§2.5] vacantes compartidas=20 (doc: 20), pares val afectados=22 (doc: 22), positivos afectados=9 (doc: 9)
+[19:58:30] [§2.3/R1] truncados: train=13 (doc: 13), validation=4 (doc: 4), validation utilizables=3
+[19:58:30] [§2.3/R1] propiedad de prefijo en todos los truncados: True
+[19:58:30] [anclajes §5.3] P@1: congelado 0.25 | simulado 0.2496 (OK)
+[19:58:30] [anclajes §5.3] P@3: congelado 0.25 | simulado 0.2498 (OK)
+[19:58:30] [anclajes §5.3] NDCG@3: congelado 0.393 | simulado 0.3928 (OK)
+[19:58:30] [anclajes §5.3] NDCG@5: congelado 0.544 | simulado 0.5438 (OK)
+[19:58:30] [anclajes §5.3] MRR: congelado 0.489 | simulado 0.4888 (OK)
+[19:58:30] [C1/§5.4] selfcheck del harness en proceso: OK (casos A/B/C + macro)
+[19:58:30] [pytest] returncode=0; reporte en pytest_report.txt
+[19:58:30] [pytest] 100% pruebas en verde — compuerta E0 superada
+[19:58:30] [artefacto] results\E0_preparacion\e0_report.json
+[19:58:30] ===== fin | duración 0.9 s =====

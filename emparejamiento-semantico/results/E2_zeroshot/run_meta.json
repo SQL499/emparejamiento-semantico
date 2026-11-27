@@ -1,0 +1,20 @@
+{
+  "experimento": "E2_zeroshot",
+  "inicio": "2026-07-20T20:01:20",
+  "git_commit": "879492f624b80c336de46fdeb1dd569d7f4d07ae",
+  "git_dirty": true,
+  "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+  "argv": [
+    "scripts/e2_zeroshot.py"
+  ],
+  "fin": "2026-07-20T20:01:30",
+  "duracion_seg": 10.4,
+  "estado": "OK",
+  "agregados": {
+    "P@1": 0.59375,
+    "P@3": 0.40625,
+    "NDCG@3": 0.7310246643973242,
+    "NDCG@5": 0.7898992310293578,
+    "MRR": 0.7536458333333333
+  }
+}

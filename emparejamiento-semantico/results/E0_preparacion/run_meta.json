@@ -1,0 +1,13 @@
+{
+  "experimento": "E0_preparacion",
+  "inicio": "2026-07-20T19:58:29",
+  "git_commit": "2340063948a4b7cfd84bf93b807f1db7765332ae",
+  "git_dirty": false,
+  "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+  "argv": [
+    "scripts/e0_prep.py"
+  ],
+  "fin": "2026-07-20T19:58:30",
+  "duracion_seg": 0.9,
+  "estado": "OK"
+}

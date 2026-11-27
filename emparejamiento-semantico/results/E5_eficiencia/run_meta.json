@@ -1,0 +1,13 @@
+{
+  "experimento": "E5_eficiencia",
+  "inicio": "2026-07-20T20:21:35",
+  "git_commit": "a66a98c722f415cf4b8e1acede724604f7fb7a3b",
+  "git_dirty": true,
+  "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+  "argv": [
+    "scripts/e5_efficiency.py"
+  ],
+  "fin": "2026-07-20T20:24:15",
+  "duracion_seg": 159.9,
+  "estado": "OK"
+}

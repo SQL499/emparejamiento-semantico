@@ -1,0 +1,9 @@
+{
+  "config": "B2",
+  "loss": "cosine",
+  "epochs": 2,
+  "batch_size": 16,
+  "n_ejemplos": 800,
+  "segundos": 25.0,
+  "modelo_final_dir": "models\\finetuned_final"
+}
