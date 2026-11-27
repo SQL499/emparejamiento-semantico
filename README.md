@@ -24,7 +24,6 @@ Aplicación web que ordena ofertas de trabajo del Perú según la afinidad semá
 14. [Resultados](#resultados)
 15. [Código del experimento](#código-del-experimento)
 16. [Preguntas que el diseño ya responde](#preguntas-que-el-diseño-ya-responde)
-17. [Qué no está en este repositorio](#qué-no-está-en-este-repositorio)
 
 ## Enlaces del entregable
 
