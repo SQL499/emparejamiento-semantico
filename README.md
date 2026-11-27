@@ -1,6 +1,5 @@
 # Emparejamiento semántico entre perfiles laborales y ofertas de empleo
 
-Aplicación web que ordena ofertas de trabajo del Perú según la afinidad semántica con el perfil de un postulante. El núcleo es un modelo de lenguaje ajustado sobre datos abiertos del Ministerio de Trabajo y Promoción del Empleo (MTPE). La aplicación es el vehículo que carga ese modelo, persiste el catálogo y muestra el ranking.
 
 **Autores:** José Fernando Céspedes Ticona y José Guillermo Melgar Puertas  
 **Programa:** Ciencias de la Computación, Universidad Peruana de Ciencias Aplicadas  
