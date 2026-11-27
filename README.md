@@ -25,10 +25,11 @@
 
 | Pieza | Enlace |
 |---|---|
-| Código, datos, resultados y memorias | https://github.com/SQL499/emparejamiento-semantico |
+| Código, datos y resultados | https://github.com/SQL499/emparejamiento-semantico |
 | Docker Compose | https://github.com/SQL499/emparejamiento-semantico/blob/main/Dockerizacion/docker-compose.yml |
 | Imagen de la API (modelo y catálogo de ingesta) | https://hub.docker.com/r/sql499/emparejamiento-api |
 | Imagen del frontend | https://hub.docker.com/r/sql499/emparejamiento-frontend |
+| Modelo entrenado | https://huggingface.co/SQL499/emparejamiento-finetuned |
 | Modelo base, revisión usada en los experimentos | https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/commit/e8f8c211226b894fcb81acc59f3b34ba3efd5f42 |
 
 La primera descarga de la imagen de la API pesa varios GB: incluye el modelo entrenado y los archivos que la ingesta necesita. El arranque posterior es más corto.
@@ -237,7 +238,7 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-Python 3.10 o superior. El clon de GitHub no incluye `model.safetensors`. Sin ese archivo, el arranque manual no encuentra el modelo. La imagen de Docker sí lo trae.
+Python 3.10 o superior. El clon de GitHub no incluye `model.safetensors`. Para el arranque manual hay que colocar los pesos en `emparejamiento-semantico/models/finetuned_final/`. Están publicados en https://huggingface.co/SQL499/emparejamiento-finetuned. La imagen de Docker ya los trae.
 
 ## Base de datos
 
@@ -284,7 +285,7 @@ Carpetas y archivos:
 | Pieza | Dónde está | En GitHub |
 |---|---|---|
 | Configuración y tokenizador | `emparejamiento-semantico/models/finetuned_final/` | Sí, salvo el archivo de pesos |
-| Pesos `model.safetensors` (449 MB) | La misma carpeta en la máquina de desarrollo, y dentro de la imagen Docker | No. GitHub rechaza archivos de más de 100 MB |
+| Pesos `model.safetensors` (449 MB) | https://huggingface.co/SQL499/emparejamiento-finetuned y dentro de la imagen Docker | No. GitHub rechaza archivos de más de 100 MB |
 | Copias locales del modelo base (ONNX, OpenVINO, TensorFlow, PyTorch, unos 4.4 GB) | `models/paraphrase-multilingual-MiniLM-L12-v2/` | No. Se vuelven a obtener con la revisión de Hugging Face |
 
 Carga mínima:
@@ -292,7 +293,7 @@ Carga mínima:
 ```python
 from sentence_transformers import SentenceTransformer
 
-model = SentenceTransformer("models/finetuned_final")
+model = SentenceTransformer("SQL499/emparejamiento-finetuned")
 model.max_seq_length = 256
 perfil = model.encode(
     "Formacion: CONTABILIDAD (9 Ciclo). Experiencia: registro contable en SIAF",
