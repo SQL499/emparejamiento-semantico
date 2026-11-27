@@ -1,8 +1,5 @@
 # Emparejamiento semántico entre perfiles laborales y ofertas de empleo
 
-
-**Autores:** José Fernando Céspedes Ticona y José Guillermo Melgar Puertas  
-**Programa:** Ciencias de la Computación, Universidad Peruana de Ciencias Aplicadas  
 **Objetivo:** desarrollar un modelo de embeddings de oraciones para el emparejamiento semántico entre perfiles laborales y ofertas de empleo en el Perú, e integrarlo en una aplicación web que sirve de vehículo de demostración.
 
 ## Contenido
